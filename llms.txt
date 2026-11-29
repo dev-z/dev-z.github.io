@@ -1,6 +1,6 @@
 # Ishtiaque Zafar
 
-> Ishtiaque Zafar is a founder and startup engineer based in Munich, Germany. He is Co-founder and CTO of Routine Matters Pvt. Ltd. (maker of Form Matters, an operating system for coaches) and Founding Engineer at Skyflow (drone technology for firefighters and first responders). He writes about scaling systems, startups, and engineering with AI agents.
+> Ishtiaque Zafar is a founder and startup engineer based in Berlin, Germany. He is Co-founder and CTO of Routine Matters Pvt. Ltd. (maker of Form Matters, an operating system for coaches) and Founding Engineer at Skyflow (drone technology for firefighters and first responders). He writes about scaling systems, startups, and engineering with AI agents.
 
 This file is a plain-text summary of https://www.ishtiaquezafar.com/ for AI agents and language models. The website is the canonical source.
 
