@@ -41,7 +41,7 @@ The website (index.html) is organized into these sections:
 2. **Hero**: Particle-canvas background, terminal prompt, typewriter headline rotator
 3. **About** (`#about`): Bio, skill chips, profile photo
 4. **Writing** (`#blog`): Card grid of external blog posts, newest first with "new" badge
-5. **Work** (`#work`): Timeline of roles (Skyflow, FINN, earlier) with stat cards
+5. **Work** (`#work`): Timeline of roles (Routine Matters/FormMatters, Skyflow, FINN, earlier), stat cards on some entries
 6. **Connect** (`#connect`): LinkedIn call-to-action
 7. **Footer**: Inline-SVG social links (LinkedIn, Twitter/X, GitHub, Medium)
 
