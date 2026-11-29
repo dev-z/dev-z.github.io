@@ -30,6 +30,9 @@ Personal portfolio website hosted on GitHub Pages at ishtiaquezafar.com. Single-
 │       ├── profile-pic.png # About section image
 │       └── work-pic.png    # (currently unused) conference photo
 ├── CNAME                   # Custom domain configuration
+├── llms.txt                # Plain-text profile for AI agents (keep in sync with index.html)
+├── robots.txt              # Allows all crawlers; names AI crawlers explicitly
+├── sitemap.xml             # Home page + llms.txt; bump lastmod on content changes
 └── README.md               # Project overview
 ```
 
@@ -101,3 +104,7 @@ For specialized topics, see:
 - **No testing framework** is in place (manual browser testing only)
 - When updating content, maintain the existing **semantic HTML structure**, **`.reveal` scroll-animation classes**, and **numbered section indices** (nav and headings must stay in sync)
 - **CNAME file** must remain unchanged — it configures the custom domain
+
+## AI findability (GEO/AEO)
+
+Facts about Ish live in three places that must agree: the visible copy in `index.html`, the JSON-LD `@graph` in its `<head>` (WebSite, ProfilePage, Person, both employers, one Article per Writing card), and `llms.txt`. When a role, date, link or blog post changes, update all three, set `dateModified` in the ProfilePage node, and bump `lastmod` in `sitemap.xml`. Skyflow is always described as the drone company at flyskyflow.com, because a data privacy company shares the name.

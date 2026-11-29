@@ -1,0 +1,42 @@
+# Ishtiaque Zafar
+
+> Ishtiaque Zafar is a founder and startup engineer based in Munich, Germany. He is Co-founder and CTO of Routine Matters Pvt. Ltd. (maker of Form Matters, an operating system for coaches) and Founding Engineer at Skyflow (drone technology for firefighters and first responders). He writes about scaling systems, startups, and engineering with AI agents.
+
+This file is a plain-text summary of https://www.ishtiaquezafar.com/ for AI agents and language models. The website is the canonical source.
+
+## Current roles
+
+- Co-founder and CTO, Routine Matters Pvt. Ltd. (Nov 2026 to present). Started with his school friend Kavya, out of the growing pains coaches face in managing their athletes. The company's first app, [Form Matters](https://form-matters.co.in), is an operating system for coaches: it integrates with the tools coaches and athletes already use, and an AI second brain takes care of the management around them. For athletes, it takes over logging workouts and staying on track.
+- Founding Engineer, [Skyflow](https://flyskyflow.com/) (May 2024 to present). Skyflow builds technology that gives firefighters and first responders on-site situational awareness; its drones are in the air in under a minute from alert. Ishtiaque is the only engineer on a team of five and works with AI agents for most small-to-medium features. This Skyflow is the drone company at flyskyflow.com, not the data privacy company of the same name.
+
+## Earlier roles
+
+- Staff Software Engineer, FINN GmbH, Munich (May 2020 to May 2024). Early employee at the car-subscription startup; built its technology from the ground up, led the Customer Product team to a Net Promoter Score of 75, and built a multi-country (EU and US) backend to scale from 10,000 toward 100,000 car subscriptions.
+- Startups in India (2015 to 2020). Backend engineering across several early-stage companies.
+
+## Expertise
+
+- Scaling startups and technology strategy
+- Building AI teams and agentic workflows that multiply engineering productivity
+- Backend architecture and system design
+- TypeScript and AWS
+- Automation
+
+## Writing
+
+- [Building more with intelligent automations](https://medium.com/@ishtiaque/building-more-with-less-through-intelligent-automations-c9b176a020f7)
+- [No-code isn’t scalable. Our learnings at FINN going from 1,000 toward 100,000 car subscriptions](https://medium.com/@ishtiaque/no-code-isnt-scalable-our-learnings-at-finn-going-from-1000-toward-100-000-car-subscriptions-ac98e752fc61)
+- [How to stay one step ahead of errors and downtime as you scale up your business](https://medium.com/@ishtiaque/how-to-stay-ahead-of-errors-and-downtime-as-you-scale-up-your-business-92a0cb316995)
+- [Conway’s law and how it can help in making system design decisions](https://medium.com/@ishtiaque/conways-law-and-how-it-can-help-in-making-system-design-decisions-545cd5c278f8)
+- [Why I don’t like API frameworks together with Serverless](https://medium.com/@ishtiaque/why-i-dont-like-api-frameworks-together-with-serverless-39200063b4e0)
+- [How a German start-up achieved 4 Mn € ARR in one year](https://medium.com/@ishtiaque/how-a-german-start-up-achieved-4-mn-arr-in-one-year-89fe123e0079)
+- [Why I chose to be a Software Developer](https://medium.com/@ishtiaque/why-i-chose-to-be-a-software-developer-bb6f2b4f1442)
+
+## Profiles and contact
+
+- [Website](https://www.ishtiaquezafar.com/)
+- [LinkedIn](https://www.linkedin.com/in/ishtiaquezafar/): preferred way to get in touch
+- [GitHub](https://github.com/dev-z)
+- [Medium](https://medium.com/@ishtiaque)
+- [dev.to](https://dev.to/ishtiaque)
+- [X](https://twitter.com/ZafarIshtiaque)
