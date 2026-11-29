@@ -40,81 +40,174 @@
 
         <!-- Additional SEO -->
         <link rel="canonical" href="https://www.ishtiaquezafar.com/" />
+        <link rel="alternate" type="text/markdown" href="https://www.ishtiaquezafar.com/llms.txt" title="Plain-text profile for AI agents" />
         <meta name="robots" content="index, follow" />
         <meta name="googlebot" content="index, follow" />
         <meta name="theme-color" content="#0c0c0f" />
 
-        <!-- JSON-LD Structured Data - Person Schema -->
+        <!-- JSON-LD structured data: WebSite, ProfilePage, Person, employers, articles (one linked graph) -->
         <script type="application/ld+json">
         {
           "@context": "https://schema.org",
-          "@type": "Person",
-          "name": "Ishtiaque Zafar",
-          "url": "https://www.ishtiaquezafar.com",
-          "image": "https://www.ishtiaquezafar.com/assets/img/profile-pic.png",
-          "jobTitle": "Founder / Startup Engineer",
-          "worksFor": [
+          "@graph": [
             {
-              "@type": "Organization",
-              "name": "Routine Matters Pvt. Ltd."
+              "@type": "WebSite",
+              "@id": "https://www.ishtiaquezafar.com/#website",
+              "name": "Ishtiaque Zafar's Portfolio",
+              "alternateName": "Ishtiaque's World",
+              "url": "https://www.ishtiaquezafar.com/",
+              "description": "Personal portfolio and tech blog of Ishtiaque Zafar, founder and startup engineer building the tech and strategy for scaling with AWS, TypeScript, and AI-powered automation.",
+              "inLanguage": "en",
+              "author": {
+                "@id": "https://www.ishtiaquezafar.com/#person"
+              }
             },
             {
-              "@type": "Organization",
-              "name": "Skyflow"
-            }
-          ],
-          "alumniOf": [
+              "@type": "ProfilePage",
+              "@id": "https://www.ishtiaquezafar.com/#profile",
+              "url": "https://www.ishtiaquezafar.com/",
+              "name": "Ishtiaque Zafar - Founder / Startup Engineer",
+              "isPartOf": {
+                "@id": "https://www.ishtiaquezafar.com/#website"
+              },
+              "mainEntity": {
+                "@id": "https://www.ishtiaquezafar.com/#person"
+              },
+              "dateModified": "2026-11-29"
+            },
             {
-              "@type": "Organization",
-              "name": "FINN GmbH"
+              "@type": "Person",
+              "@id": "https://www.ishtiaquezafar.com/#person",
+              "name": "Ishtiaque Zafar",
+              "givenName": "Ishtiaque",
+              "familyName": "Zafar",
+              "url": "https://www.ishtiaquezafar.com/",
+              "image": "https://www.ishtiaquezafar.com/assets/img/profile-pic.png",
+              "jobTitle": "Founder / Startup Engineer",
+              "description": "Ishtiaque Zafar is a founder and startup engineer based in Munich, Germany. He is Co-founder and CTO of Routine Matters Pvt. Ltd., the company behind Form Matters, an operating system for coaches, and Founding Engineer at Skyflow, which builds drone technology for firefighters and first responders. He was previously Staff Software Engineer at FINN GmbH and writes about scaling systems, startups, and engineering with AI agents.",
+              "worksFor": [
+                {
+                  "@type": "Organization",
+                  "@id": "https://www.ishtiaquezafar.com/#routine-matters",
+                  "name": "Routine Matters Pvt. Ltd.",
+                  "description": "Company behind Form Matters, an operating system for coaches that integrates with the tools coaches and athletes already use and adds an AI second brain for athlete management.",
+                  "foundingDate": "2026-11",
+                  "founder": {
+                    "@id": "https://www.ishtiaquezafar.com/#person"
+                  },
+                  "brand": {
+                    "@type": "Brand",
+                    "name": "Form Matters",
+                    "url": "https://form-matters.co.in"
+                  }
+                },
+                {
+                  "@type": "Organization",
+                  "@id": "https://www.ishtiaquezafar.com/#skyflow",
+                  "name": "Skyflow",
+                  "url": "https://flyskyflow.com/",
+                  "description": "Drone technology company giving firefighters and first responders on-site situational awareness."
+                }
+              ],
+              "alumniOf": [
+                {
+                  "@type": "Organization",
+                  "name": "FINN GmbH"
+                }
+              ],
+              "knowsAbout": [
+                "Scaling Startups",
+                "Scaling Strategy",
+                "Technology Strategy",
+                "Building AI Teams",
+                "AWS",
+                "TypeScript",
+                "Backend Systems",
+                "Startup Engineering",
+                "AI Automation",
+                "Agentic Workflows",
+                "AI-Friendly Code",
+                "Cloud Computing",
+                "Software Engineering"
+              ],
+              "sameAs": [
+                "https://www.linkedin.com/in/ishtiaquezafar/",
+                "https://twitter.com/ZafarIshtiaque",
+                "https://github.com/dev-z",
+                "https://medium.com/@ishtiaque",
+                "https://dev.to/ishtiaque"
+              ],
+              "homeLocation": {
+                "@type": "Place",
+                "name": "Munich, Germany"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Munich",
+                "addressCountry": "DE"
+              },
+              "nationality": {
+                "@type": "Country",
+                "name": "India"
+              }
+            },
+            {
+              "@type": "Article",
+              "headline": "Building more with intelligent automations",
+              "url": "https://medium.com/@ishtiaque/building-more-with-less-through-intelligent-automations-c9b176a020f7",
+              "author": {
+                "@id": "https://www.ishtiaquezafar.com/#person"
+              }
+            },
+            {
+              "@type": "Article",
+              "headline": "No-code isn’t scalable. Our learnings at FINN going from 1,000 toward 100,000 car subscriptions",
+              "url": "https://medium.com/@ishtiaque/no-code-isnt-scalable-our-learnings-at-finn-going-from-1000-toward-100-000-car-subscriptions-ac98e752fc61",
+              "author": {
+                "@id": "https://www.ishtiaquezafar.com/#person"
+              }
+            },
+            {
+              "@type": "Article",
+              "headline": "How to stay one step ahead of errors and downtime as you scale up your business",
+              "url": "https://medium.com/@ishtiaque/how-to-stay-ahead-of-errors-and-downtime-as-you-scale-up-your-business-92a0cb316995",
+              "author": {
+                "@id": "https://www.ishtiaquezafar.com/#person"
+              }
+            },
+            {
+              "@type": "Article",
+              "headline": "Conway’s law and how it can help in making system design decisions",
+              "url": "https://medium.com/@ishtiaque/conways-law-and-how-it-can-help-in-making-system-design-decisions-545cd5c278f8",
+              "author": {
+                "@id": "https://www.ishtiaquezafar.com/#person"
+              }
+            },
+            {
+              "@type": "Article",
+              "headline": "Why I don’t like API frameworks together with Serverless",
+              "url": "https://medium.com/@ishtiaque/why-i-dont-like-api-frameworks-together-with-serverless-39200063b4e0",
+              "author": {
+                "@id": "https://www.ishtiaquezafar.com/#person"
+              }
+            },
+            {
+              "@type": "Article",
+              "headline": "How a German start-up achieved 4 Mn € ARR in one year",
+              "url": "https://medium.com/@ishtiaque/how-a-german-start-up-achieved-4-mn-arr-in-one-year-89fe123e0079",
+              "author": {
+                "@id": "https://www.ishtiaquezafar.com/#person"
+              }
+            },
+            {
+              "@type": "Article",
+              "headline": "Why I chose to be a Software Developer",
+              "url": "https://medium.com/@ishtiaque/why-i-chose-to-be-a-software-developer-bb6f2b4f1442",
+              "author": {
+                "@id": "https://www.ishtiaquezafar.com/#person"
+              }
             }
-          ],
-          "knowsAbout": [
-            "Scaling Startups",
-            "Scaling Strategy",
-            "Technology Strategy",
-            "Building AI Teams",
-            "AWS",
-            "TypeScript",
-            "Backend Systems",
-            "Startup Engineering",
-            "AI Automation",
-            "Agentic Workflows",
-            "AI-Friendly Code",
-            "Cloud Computing",
-            "Software Engineering"
-          ],
-          "sameAs": [
-            "https://www.linkedin.com/in/ishtiaquezafar/",
-            "https://twitter.com/ZafarIshtiaque",
-            "https://github.com/dev-z",
-            "https://medium.com/@ishtiaque",
-            "https://dev.to/ishtiaque"
-          ],
-          "address": {
-            "@type": "PostalAddress",
-            "addressCountry": "DE"
-          },
-          "nationality": {
-            "@type": "Country",
-            "name": "India"
-          }
-        }
-        </script>
-
-        <!-- JSON-LD Structured Data - WebSite Schema -->
-        <script type="application/ld+json">
-        {
-          "@context": "https://schema.org",
-          "@type": "WebSite",
-          "name": "Ishtiaque Zafar's Portfolio",
-          "alternateName": "Ishtiaque's World",
-          "url": "https://www.ishtiaquezafar.com",
-          "description": "Personal portfolio and tech blog of Ishtiaque Zafar, founder and startup engineer building the tech and strategy for scaling with AWS, TypeScript, and AI-powered automation.",
-          "author": {
-            "@type": "Person",
-            "name": "Ishtiaque Zafar"
-          }
+          ]
         }
         </script>
     </head>
