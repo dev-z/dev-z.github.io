@@ -623,6 +623,13 @@ ul {
     margin-bottom: 1.5rem;
 }
 
+.connect-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
 .connect p {
     color: var(--text-dim);
     margin-bottom: 2.5rem;

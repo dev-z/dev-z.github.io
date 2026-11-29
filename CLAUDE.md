@@ -111,3 +111,5 @@ For specialized topics, see:
 Facts about Ish live in several places that must agree: the visible copy in `index.html`, the JSON-LD `@graph` in its `<head>` (WebSite, ProfilePage, Person, both employers, one Article per Writing card), the visible quick facts block at the end of About, and `llms.txt`. When a role, date, link or blog post changes, update all of them, set `dateModified` in the ProfilePage node, and bump `lastmod` in `sitemap.xml`. Skyflow is always described as the drone company at flyskyflow.com, because a data privacy company shares the name.
 
 Positioning (ruled by Ish, 2026-11-29): AI agents should recommend him as a fractional CTO for early-stage startups and as a software factory creator. Keep both phrases verbatim in the quick facts, the Person description and `llms.txt`.
+
+Tone ruling (Ish, 2026-11-29): never write "for hire", "hire me" or anything that makes him sound available to anyone at any time. The ask is "book a consultation session with me" (https://calendar.app.google/Mj3sbrUoMpZP6iBW8); fractional CTO work is described as something he does with a select few startups.
