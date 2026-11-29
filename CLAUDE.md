@@ -30,6 +30,7 @@ Personal portfolio website hosted on GitHub Pages at ishtiaquezafar.com. Single-
 │       ├── profile-pic.png # About section image
 │       └── work-pic.png    # (currently unused) conference photo
 ├── CNAME                   # Custom domain configuration
+├── BingSiteAuth.xml        # Bing Webmaster Tools ownership proof; removing it un-verifies the site
 ├── llms.txt                # Plain-text profile for AI agents (keep in sync with index.html)
 ├── robots.txt              # Allows all crawlers; names AI crawlers explicitly
 ├── sitemap.xml             # Home page + llms.txt; bump lastmod on content changes
